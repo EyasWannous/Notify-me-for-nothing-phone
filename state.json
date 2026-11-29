@@ -15,9 +15,9 @@
     "Detail": "amazon, redirected to B0GQGLVVX6 (requested variant unavailable) (via proxy)"
   },
   "https://supermall.noon.com/uae-ar/~nothing/phone-4a-5g-dual-sim-black-8gb-ram-256gb-middle-east-version/N70306988V/p/": {
-    "Status": "Error",
+    "Status": "Blocked",
     "Price": null,
-    "Detail": "TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
+    "Detail": "HTTP 403 / bot protection"
   },
   "https://www.carrefouruae.com/mafuae/en/smartphones/nothing-phone-4a-dual-sim-8gb-ram-256gb-5g-white-middle-east-version/p/6974434228078?offer=offer_1005322469\u0026sellerId=22469\u0026sid=DEFAULT": {
     "Status": "Unknown",
