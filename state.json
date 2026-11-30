@@ -40,9 +40,9 @@
     "Detail": "amazon (via proxy)"
   },
   "https://engagestores.ae/product/nothing-phone-4a-8gb-ram-128gb-storage-snapdragon-7s-gen-4-octa-core-processor-50mp-50mp-8mp-rear-camera-white/": {
-    "Status": "Error",
-    "Price": null,
-    "Detail": "TaskCanceledException: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
+    "Status": "OutOfStock",
+    "Price": 1999.00,
+    "Detail": "json-ld"
   },
   "https://www.carrefouruae.com/mafuae/en/smartphones/nothing-phone-4a-dual-sim-8gb-ram-128gb-5g-black-middle-east-version/p/6974434227675?offer=offer_160722548\u0026sellerId=2548\u0026sid=DEFAULT": {
     "Status": "Unknown",
